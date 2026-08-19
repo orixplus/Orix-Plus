@@ -1,0 +1,6 @@
+{
+  "name": "Orix Plus - Mizo Driving License Mock Test",
+  "description": "Comprehensive Mizo & English driving rules mock test and study guide portal by Orix Plus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
